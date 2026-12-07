@@ -1,0 +1,72 @@
+{
+  "source": "https://aclanthology.org/2026.aimecon-wip.37.pdf",
+  "location": "Figure 1, printed page 292; numeric cells manually transcribed",
+  "behaviors": ["State sequence","Loop","Branch","Multiple scopes","State/transition names","Text output","Media output","Button input","Color-code input","Text input","Hints","Encouragement","Levels"],
+  "models": {
+    "frontier":"Claude Fable 5*",
+    "gemma4":"Gemma-4-31B",
+    "gemma3":"Gemma-3-27B",
+    "olmo3":"OLMo-3-32B",
+    "qwen":"Qwen3.6-35B",
+    "deepseek":"DeepSeek-R1-70B",
+    "glm":"GLM-4.7-flash",
+    "llama":"Llama-3.3-70B",
+    "granite":"Granite-4-tiny",
+    "gptoss":"GPT-OSS-120B",
+    "rnj":"RNJ-1",
+    "phi":"Phi-4-reasoning"
+  },
+  "common_open_models": ["gemma4","gemma3","olmo3","qwen","deepseek","glm","llama","granite","gptoss","rnj"],
+  "games": [
+    {
+      "id":"fraction-pong","name":"Fraction Pong","density":"rich",
+      "column_order":["frontier","gemma4","gemma3","olmo3","qwen","deepseek","glm","llama","granite","gptoss","rnj"],
+      "gold":[1,1,1,1,1,1,0,1,1,1,0,1,1],
+      "rows":[
+        [1,1,1,1,1,1,1,1,1,1,1],
+        [1,1,1,1,1,1,0,1,0,0,0],
+        [1,1,1,1,1,1,1,1,0,1,1],
+        [1,1,1,1,1,1,1,1,0,1,0],
+        [1,1,1,0,1,1,1,1,1,0,0],
+        [1,1,1,1,1,1,1,1,1,1,0],
+        [0,0,0,0,0,0,0,0,0,0,0],
+        [1,1,1,1,1,1,1,0,1,1,0],
+        [1,1,1,1,1,0,0,1,0,1,0],
+        [1,1,0,1,1,1,1,0,1,1,0],
+        [0,0,0,0,0,0,0,0,0,0,0],
+        [1,0,1,1,0,0,0,0,1,0,0],
+        [1,1,0,0,0,0,1,0,1,0,0]
+      ]
+    },
+    {
+      "id":"square-roots","name":"Square Roots","density":"sparse",
+      "column_order":["rnj","granite","qwen","frontier","deepseek","llama","gemma4","glm","gemma3","olmo3","phi","gptoss"],
+      "gold":[1,0,0,0,1,0,0,1,1,0,0,0,0],
+      "rows":[
+        [1,1,1,1,1,1,1,1,1,1,1,1],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,1,0,0,0,0,0,1],
+        [1,1,1,1,1,1,1,1,1,0,0,1],
+        [1,1,1,1,1,1,1,1,1,1,1,1],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [1,1,1,1,1,1,1,1,0,1,1,1],
+        [1,1,1,1,1,0,1,1,0,1,1,1],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,1,1,1,1,1,1,0,0,1]
+      ]
+    }
+  ],
+  "reported_pooled_counts": {
+    "fraction-pong":{"tn":22,"fp":0,"fn":34,"tp":87},
+    "square-roots":{"tn":77,"fp":31,"fn":15,"tp":33}
+  },
+  "limits":[
+    "Names are the paper's printed model labels, not independently verified checkpoint or architecture specifications.",
+    "Gold is the paper's resolved human reference, not independently adjudicated ground truth.",
+    "Two games only; no original design JSON, participant-level logs or new model outputs were acquired.",
+    "Non-responses are omitted columns, never coded as an absent behavior."
+  ]
+}
