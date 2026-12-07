@@ -44,7 +44,3 @@ copyright attribution is preserved in source citations. Public derivatives will
 publish factual numeric transcriptions with cell provenance and original analysis,
 not the original PDF or figures. No student-identifying content is copied.
 
-Eligibility: no match in original41/imported137 professor name lists. Existing
-email history in harsh.kashyap2001@gmail.com remains unverified because that
-account is not connected. No send is authorized. This new project is session-local;
-canonical trackers and all imported projects remain read-only.
