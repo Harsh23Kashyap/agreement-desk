@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "source_predictions": 299,
+  "cases": 26,
+  "committees": 1023,
+  "table2_model_scores": 23,
+  "rejected_mutations": [
+    "wrong-cell",
+    "missing-case",
+    "wrong-committee"
+  ],
+  "review_scope": "Separate implementation by the same author, not external or blind review"
+}
